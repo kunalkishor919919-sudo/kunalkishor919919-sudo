@@ -1,6 +1,6 @@
-<!-- Waving Gradient Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:8B5CF6&height=220&section=header&text=Kunal%20Kishor&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Azure%20Landing%20Zone%20%26%20CI%2FCD%20Architect&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" alt="Kunal Kishor Header" />
+  <h1>Kunal Kishor</h1>
+  <p><b>DevOps Engineer | Azure Landing Zone &amp; CI/CD Architect</b></p>
 </div>
 
 <!-- Dual Animated Typing SVGs -->
@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/Architecture-ALZ_Hub_%26_Spoke-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/CI%2FCD-PR_%7C_CI_%7C_CD_Automation-8B5CF6?style=for-the-badge&logo=azuredevops&logoColor=white" />
   <img src="https://img.shields.io/badge/Security-Sentinel_%2B_PIM_%2B_WAF-10B981?style=for-the-badge&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Observability-Monitor_%2B_App_Insights-F59E0B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Observability-Azure_Monitor-F59E0B?style=for-the-badge" />
 </div>
 
 <br />
@@ -33,7 +33,7 @@
   <a href="#-live-github-metrics"><b>GitHub Stats</b></a>
   <br /><br />
   <a href="mailto:kunalkishor919919@gmail.com"><img src="https://img.shields.io/badge/Email-kunalkishor919919%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/kunal-kishor919/"><img src="https://img.shields.io/badge/LinkedIn-kunal--kishor919-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kunal-kishor919/"><img src="https://img.shields.io/badge/LinkedIn-kunal--kishor919-0A66C2?style=flat-square" /></a>
   <img src="https://komarev.com/ghpvc/?username=kunalkishor919919-sudo&label=Profile%20Views&color=00D2FF&style=flat-square" alt="Profile Views" />
 </div>
 
