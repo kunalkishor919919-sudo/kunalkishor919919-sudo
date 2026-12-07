@@ -33,7 +33,7 @@
   <a href="#-live-github-metrics"><b>GitHub Stats</b></a>
   <br /><br />
   <a href="mailto:kunalkishor919919@gmail.com"><img src="https://img.shields.io/badge/Email-kunalkishor919919%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/kunal-kishor919/"><img src="https://img.shields.io/badge/LinkedIn-kunal--kishor919-0A66C2?style=flat-square" /></a>
+  <a href="https://www.linkedin.com/in/kunal-kishor919/"><img src="https://img.shields.io/badge/LinkedIn-Kunal%20Kishor-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=kunalkishor919919-sudo&label=Profile%20Views&color=00D2FF&style=flat-square" alt="Profile Views" />
 </div>
 
